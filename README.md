@@ -70,7 +70,30 @@ Combines the three signals using a simple formula.
 ### ✔ Global Score  
 Aggregates claim-level scores to assess entire outputs.
 
----
+## 🤖 Switching to a Real LLM (OpenAI, LLaMA, Mistral)
 
+To plug in a real LLM, replace the dummy model with your preferred API:
+
+class OpenAILLMClient(BaseLLMClient):
+    def generate(self, prompt, temperature=0.0):
+        response = openai.chat.completions.create(
+            model="gpt-4.1-mini",
+            messages=[{"role": "user", "content": prompt}],
+            temperature=temperature
+        )
+        return response.choices[0].message.content
+
+
+Then use:
+
+model1 = OpenAILLMClient()
+model2 = OpenAILLMClient()
+models = [model1, model2]
+
+## How to run?
+You can directly clone this github repo - run the ipynb in a jupyter notebook or run the script file that ends with .py extension
+
+## Contributors
+Srividhya Sethuraman
 
 
