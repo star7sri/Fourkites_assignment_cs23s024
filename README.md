@@ -1,8 +1,8 @@
-🌟 HALO: Hallucination Analysis via Likelihood & Oversight
+🌟 ## HALO: Hallucination Analysis via Likelihood & Oversight ##
 
 A Lightweight Multi-Signal Framework for Detecting Hallucinations in LLM Outputs
 
-🚀 Overview
+🚀 ## Overview ##
 
 HALO is a compact, self-contained Python demonstration that shows how hallucinations in LLM-generated content can be detected using intrinsic model signals, consistency checks, and lightweight plausibility rules—all without requiring ground-truth datasets or external knowledge bases.
 
